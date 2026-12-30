@@ -1,16 +1,19 @@
-# React + Vite
+Gaviotas Racquet Club
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Website for a real client: a vacation rental complex in Mazatlán's Golden Zone, three blocks from the beach. Visitors can browse the apartments and contact the owner directly through WhatsApp.
 
-Currently, two official plugins are available:
+What I built
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive landing page with a hero section and a direct WhatsApp call to action
+- Apartment cards rendered dynamically from a data file using `map`
+- Dynamic WhatsApp links with a pre-filled message for each apartment, using `encodeURIComponent`
+- Reusable React components (`Hero`, `ApartmentCard`) with props
+- Grid layout that adapts to any screen size (`auto-fill` + `minmax`)
 
-## React Compiler
+Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript (ES6+)
+- CSS3 (Flexbox and Grid)
+- Vite
+- Git & GitHub
