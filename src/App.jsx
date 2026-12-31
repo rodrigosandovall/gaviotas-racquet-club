@@ -3,6 +3,8 @@ import ApartmentCard from "./components/ApartmentCard";
 import { apartments } from "./data/apartments";
 import Amenities from "./components/Amenities";
 import Gallery from "./components/Gallery";
+import Location from "./components/Location";
+import Footer from "./components/Footer";
 import "./App.css";
 
 function App() {
@@ -19,6 +21,8 @@ function App() {
           ))}
         </div>
       </main>
+      <Location />
+      <Footer />
     </>
   );
 }
